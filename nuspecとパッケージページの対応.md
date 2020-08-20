@@ -4,10 +4,10 @@
 
 <img width="943" alt="chocolatey_package2" src="https://user-images.githubusercontent.com/810042/90767434-307e4500-e328-11ea-9c33-7d174d96a0ae.png">
 
-以下のタグはどこにも情報として出現しないようだ。
+`summary`タグはパッケージの個別ページには出てこないが、パッケージ検索結果に出てくる。
 
-- `summary`
-- `requireLicenseAcceptance`
+<img width="992" alt="chocolatey_package3" src="https://user-images.githubusercontent.com/810042/90779337-a8ed0200-e338-11ea-8172-279a53fa6655.png">
+
 
 ちなみに上記画像に対応するnuspecファイルは以下の通り。
 
